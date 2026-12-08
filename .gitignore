@@ -1,0 +1,5 @@
+library/videos/
+library/runs/
+skills/viral-video-study/.venv/
+node_modules/
+.DS_Store
