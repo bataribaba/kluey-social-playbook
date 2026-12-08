@@ -38,7 +38,7 @@ Write every slide as plain text first. If the story doesn't work as text, no des
 
 ## 4. Look
 
-Keep it consistent so people recognise a Kluey post in the feed before they read it: same font family as the videos, the same card style for terms, the same colors for key words. Decide those once as a team and don't drift post to post.
+Keep it consistent so people recognise a Kluey post in the feed before they read it: same font family as the videos, the same card style for terms, the same colors for key words. Decide those once as a team (write them in `TEAM-CONTEXT.md`) and don't drift post to post.
 
 ## 5. QC (before posting)
 

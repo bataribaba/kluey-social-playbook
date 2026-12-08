@@ -5,7 +5,9 @@ description: Use for ANY Kluey social media request: a new video, a carousel, a 
 
 # Kluey social engine
 
-The front door. Read `MINDSET.md` once, then this, then load the skill for the step you are on.
+The front door. Read `MINDSET.md` and `STYLE.md` once, then this, then load the skill for the step you are on.
+
+**Read the user's team context first.** Look for a filled-in `TEAM-CONTEXT.md` (or the same details in the project's `CLAUDE.md`): their tools, asset locations, brand details, accounts and export settings. Their context wins on tools, files, assets and posting details. The playbook wins on what makes a video work (hook, story, pacing, facts) unless their context explains why it's changing that. If there's no team context, use the playbook defaults and say which ones you used.
 
 | Step | Skill | Output |
 |---|---|---|

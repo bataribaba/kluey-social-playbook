@@ -5,6 +5,8 @@ description: Use before writing or ordering any Kluey script, hook, carousel cop
 
 # Kluey storytelling: why videos go viral and how to write them
 
+The short version for humans is `MINDSET.md`. This is the detailed version.
+
 ## 1. Why a video goes viral (the short version)
 
 The platform shows a video to a small group first. If they stop, watch to the end, rewatch, share or comment, it gets shown to a bigger group. That's it. So every decision serves four numbers:

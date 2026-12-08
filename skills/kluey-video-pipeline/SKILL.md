@@ -5,7 +5,9 @@ description: Use when making a Kluey short-form video (TikTok, Reels, Shorts): t
 
 # Kluey video pipeline
 
-Load `kluey-storytelling` first (the script decides everything). Format references: `library/formats.md` and `library/breakdowns/`.
+Load `kluey-storytelling` first (the script decides everything). The visual defaults, with reference frames, are in `STYLE.md`; the pre-export checks are in `CHECKLIST.md`. Format references: `library/formats.md` and `library/breakdowns/`.
+
+Use the tools, assets and export settings from the user's `TEAM-CONTEXT.md` when they have one; the commands below are defaults.
 
 ## 1. Script to shot list
 

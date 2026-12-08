@@ -6,7 +6,19 @@ Kluey is a study app. Students add their classes and their lecture material, and
 
 Our social content shows that in under 60 seconds: one hard idea from a real class, explained so well in 3D that people save it, then points them to kluey.app.
 
-**Start with [MINDSET.md](MINDSET.md).** The skills are the steps; the mindset is what makes the videos good.
+## Read these, in this order (no setup needed)
+
+1. **[MINDSET.md](MINDSET.md):** how to think about short-form video. Why videos go viral, and the habits that make ours good.
+2. **[STYLE.md](STYLE.md):** what a Kluey video looks like, with frames from our videos and the reason behind every choice.
+3. **[library/breakdowns/](library/breakdowns/):** our two reference videos, second by second.
+4. **[CHECKLIST.md](CHECKLIST.md):** keep it open while you animate.
+5. **[TEAM-CONTEXT.md](TEAM-CONTEXT.md):** copy it into your own project and fill in your tools, assets and accounts.
+
+That's everything you need to make good videos. The skills below are for people who use Claude Code and want it to run the process with them.
+
+## Combining this with your own work (Claude Code)
+
+The skills here hold the shared approach. Your own project folder holds your context: your animation tool, character files, brand assets, accounts. Put your filled-in `TEAM-CONTEXT.md` (or its contents) in your project's `CLAUDE.md`, install these skills, and Claude uses both: the playbook for *how* to make the video, your files for *what* you're making it with. Run `git pull` in this repo now and then to get new breakdowns and rules.
 
 ## The pipeline in one picture
 
@@ -22,7 +34,7 @@ Our social content shows that in under 60 seconds: one hard idea from a real cla
 
 Step 1 never stops. The more winning videos we download and break down, the better every later step gets.
 
-## Install the skills (Claude Code)
+## Install the skills
 
 ```bash
 git clone <this repo's URL>
